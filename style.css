@@ -1,0 +1,93 @@
+/* Google Fonts Import */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    /* Modified to Sky Blue Gradient */
+    background: linear-gradient(135deg, #89f7fe 0%, #66a6ff 100%);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Glassmorphism Card Styling */
+.card, .login-card, .signup-card, .form-card {
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 25px;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    color: #003366; /* Dark color for readability */
+    margin: auto;
+}
+
+h2 {
+    color: #002244; /* Bold Dark Blue Heading */
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+/* Navigation Bar */
+nav {
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    width: 100%;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #003366; /* Dark Logo Color */
+}
+
+/* Form Elements */
+.input-group i {
+    color: #004080; /* Darker Blue Icons */
+}
+
+input, textarea {
+    background: rgba(255, 255, 255, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #002244; /* Dark text inside inputs */
+}
+
+input::placeholder, textarea::placeholder {
+    color: #004080;
+}
+
+/* Buttons */
+.btn, button, .submit-btn {
+    background: #003366; /* Bold Dark Blue Button */
+    color: #ffffff;
+    font-weight: 700;
+}
+
+.btn:hover, button:hover, .submit-btn:hover {
+    background: #00509e;
+    color: white;
+}
+
+.footer-text, .footer-text a {
+    color: #003366;
+}
+
+.logo-circle {
+    background: #003366;
+    color: #ffffff;
+}

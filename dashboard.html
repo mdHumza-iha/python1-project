@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Village Connect - Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+        body { background: linear-gradient(135deg, #89f7fe 0%, #66a6ff 100%); min-height: 100vh; }
+        nav { background: rgba(255, 255, 255, 0.2); backdrop-filter: blur(10px); padding: 15px 5%; display: flex; justify-content: space-between; align-items: center; }
+        .logo { color: #003366; font-weight: 800; font-size: 20px; display: flex; align-items: center; gap: 10px; }
+        .logout-btn { background: #003366; color: white; padding: 8px 20px; border-radius: 20px; text-decoration: none; font-weight: 600; font-size: 14px; }
+        .container { display: flex; justify-content: center; padding: 50px 20px; }
+        .form-card { background: rgba(255, 255, 255, 0.2); backdrop-filter: blur(15px); border-radius: 25px; padding: 40px; width: 100%; max-width: 500px; box-shadow: 0 15px 35px rgba(0,0,0,0.1); }
+        h2 { color: #002244; font-weight: 800; text-align: center; margin-bottom: 10px; }
+        .subtitle { color: #003366; text-align: center; font-size: 13px; margin-bottom: 30px; }
+        label { display: block; font-size: 12px; margin-bottom: 5px; color: #002244; font-weight: 600; text-transform: uppercase; }
+        input, textarea { width: 100%; padding: 12px 15px; background: rgba(255, 255, 255, 0.4); border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 12px; color: #002244; outline: none; }
+        .submit-btn { width: 100%; padding: 15px; border: none; border-radius: 12px; background: #003366; color: white; font-weight: 800; font-size: 16px; cursor: pointer; margin-top: 10px; display: flex; justify-content: center; align-items: center; gap: 10px; }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="logo"><i class="fa-solid fa-landmark"></i><span>Village Connect</span></div>
+        <a href="{{ url_for('logout') }}" class="logout-btn"><i class="fa-solid fa-right-from-bracket"></i> Logout</a>
+    </nav>
+    <div class="container">
+        <div class="form-card">
+            <h2>Doubt/Complain Submission</h2>
+            <p class="subtitle">Please fill in your details accurately to reach the Village Head.</p>
+            <form action="{{ url_for('dashboard') }}" method="POST">
+                <div class="input-group"><label>Full Name</label><input type="text" name="name" required></div>
+                <div class="input-group"><label>Age</label><input type="number" name="age" required></div>
+                <div class="input-group"><label>Father's Name</label><input type="text" name="father_name" required></div>
+                <div class="input-group"><label>Your Complaint</label><textarea name="complaint" rows="5" required></textarea></div>
+                <button type="submit" class="submit-btn"><i class="fa-solid fa-paper-plane"></i> SUBMIT APPLICATION</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
